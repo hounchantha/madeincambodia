@@ -621,14 +621,14 @@ body {
 
 .modal-close {
     position: absolute;
-    top: -10px;
-    right: -10px;
+    top: 20px;
+    right: 20px;
     background: rgba(220, 38, 38, 0.3);
     color: white;
     border: none;
     border-radius: 50%;
-    width: 45px;
-    height: 45px;
+    width: 25px;
+    height: 25px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -805,7 +805,7 @@ body {
 .manufacturer-card {
     background: white;
     border-radius: 10px;
-    padding: 9px;
+    padding: 0;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
     text-align: left;
@@ -817,6 +817,7 @@ body {
     width: 100%;
     max-width: 100%;
     border: 1px solid var(--border-color);
+    overflow: hidden;
 }
 
 .manufacturer-card:hover {
@@ -835,6 +836,27 @@ body {
 .manufacturer-card.selected:hover {
     transform: translateY(-5px); /* Keep the same transform */
     box-shadow: 0 5px 5px rgba(0,0,0,0.15); /* Keep the same shadow */
+}
+
+.manufacturer-banner {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+    margin: 0;
+}
+
+.manufacturer-content {
+    padding: 9px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.manufacturer-banner-image {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
 }
 
 .manufacturer-logo {
@@ -862,13 +884,7 @@ body {
     flex-shrink: 0;
 }
 
-.manufacturer-line {
-    width: 100%;
-    height: 0.5px;
-    background: grey;
-    border-radius: 2px;
-    margin: 100px auto 8px auto;
-}
+
 
 .manufacturer-name {
     font-size: 1.5rem;
@@ -1018,6 +1034,28 @@ body {
 .current-logo-preview img {
     max-width: 120px;
     max-height: 120px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    display: block;
+}
+
+.current-banner-preview {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+}
+
+.current-banner-preview p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.current-banner-preview img {
+    max-width: 200px;
+    max-height: 80px;
     border-radius: 4px;
     border: 1px solid #ddd;
     display: block;
